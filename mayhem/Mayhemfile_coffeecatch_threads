@@ -1,0 +1,11 @@
+project: savantenvs/coffeecatch
+target: coffeecatch-threads
+
+cmds:
+  - cmd: /mayhem/fuzz_coffeecatch_threads
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/coffeecatch-threads/testsuite

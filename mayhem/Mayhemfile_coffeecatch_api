@@ -1,0 +1,11 @@
+project: savantenvs/coffeecatch
+target: coffeecatch-api
+
+cmds:
+  - cmd: /mayhem/fuzz_coffeecatch_api
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/coffeecatch-api/testsuite
